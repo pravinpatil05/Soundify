@@ -9,7 +9,7 @@ It integrates the **Jamendo API** for free and legal music streaming and support
 
   
 
-This project follows **clean architecture principles** with clear separation between UI, logic, state, and API layers.
+Designed a modular architecture with separate frontend, backend, and API layers for improved maintainability.
 
   
 
